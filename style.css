@@ -1,0 +1,796 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:
+    linear-gradient(180deg,#07142e,#0a254a,#153e6d);
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+/* ==========================
+   STARS
+========================== */
+
+.stars{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    left:0;
+    top:0;
+
+    z-index:-2;
+
+    background-image:
+    radial-gradient(white 1px, transparent 1px);
+
+    background-size:45px 45px;
+
+    opacity:.35;
+
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+/* ==========================
+   GLASS CARD
+========================== */
+
+.glass{
+
+    width:100%;
+    max-width:900px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:30px;
+
+    padding:50px;
+
+    text-align:center;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.35);
+
+    border:1px solid rgba(255,255,255,.18);
+
+}
+
+/* ==========================
+   TITLES
+========================== */
+
+h1{
+
+    font-size:3.2rem;
+
+    font-weight:800;
+
+    margin-bottom:15px;
+
+}
+
+h2{
+
+    font-size:2rem;
+
+    color:#FFD54F;
+
+    margin-bottom:25px;
+
+}
+
+.welcome{
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    opacity:.95;
+
+    margin-bottom:35px;
+
+}
+
+/* ==========================
+   COUNTDOWN
+========================== */
+
+.countdown-box{
+
+    margin:40px 0;
+
+}
+
+.countdown-box h3{
+
+    margin-bottom:20px;
+
+    font-size:1.3rem;
+
+}
+
+#countdown{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+#countdown div{
+
+    width:110px;
+
+    background:rgba(255,255,255,.10);
+
+    padding:20px;
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+}
+
+#countdown span{
+
+    display:block;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+}
+
+#countdown small{
+
+    opacity:.75;
+
+}
+
+/* ==========================
+   INFO CARDS
+========================== */
+
+.info{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+
+    gap:20px;
+
+    margin-top:40px;
+
+}
+
+.card{
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    transition:.35s;
+
+    border:1px solid rgba(255,255,255,.12);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    background:rgba(255,255,255,.15);
+
+}
+
+.card h3{
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    opacity:.9;
+
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.buttons{
+
+    margin-top:45px;
+
+}
+
+.btn,
+.btn2,
+.map-btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:15px 34px;
+
+    border-radius:40px;
+
+    font-weight:700;
+
+    transition:.35s;
+
+    margin:10px;
+
+}
+
+.btn{
+
+    background:#ff9800;
+
+    color:white;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.07);
+
+    box-shadow:
+    0 0 30px rgba(255,152,0,.55);
+
+}
+
+.btn2{
+
+    background:white;
+
+    color:#0d3b6e;
+
+}
+
+.btn2:hover{
+
+    transform:scale(1.07);
+
+}
+
+.map-btn{
+
+    background:#4CAF50;
+
+    color:white;
+
+}
+
+.map-btn:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================
+   SECTIONS
+========================== */
+
+section{
+
+    padding:90px 30px;
+
+    text-align:center;
+
+}
+
+.about{
+
+    background:rgba(255,255,255,.03);
+
+}
+
+.about h2{
+
+    margin-bottom:25px;
+
+}
+
+.about p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+}
+
+/* ==========================
+   GALLERY
+========================== */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(150px,1fr));
+
+    gap:25px;
+
+    margin-top:40px;
+
+    max-width:900px;
+
+    margin-left:auto;
+    margin-right:auto;
+
+}
+
+.item{
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:20px;
+
+    font-size:70px;
+
+    padding:35px;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.item:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.08)
+    rotate(5deg);
+
+    background:rgba(255,255,255,.18);
+
+    box-shadow:
+    0 0 25px rgba(255,255,255,.2);
+
+}
+
+/* ==========================
+   LOCATION
+========================== */
+
+.location{
+
+    background:rgba(255,255,255,.03);
+
+}
+
+.location p{
+
+    margin:25px auto;
+
+    max-width:700px;
+
+    line-height:1.8;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    padding:60px 20px;
+
+    text-align:center;
+
+    background:#041221;
+
+}
+
+footer p{
+
+    opacity:.9;
+
+    line-height:1.8;
+
+}
+
+/* ==========================
+   FLOATING EMOJIS
+========================== */
+
+.floating-emojis{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+.floating-emojis span{
+
+    position:absolute;
+
+    bottom:-120px;
+
+    font-size:42px;
+
+    animation:floatUp linear infinite;
+
+    opacity:.75;
+
+}
+
+/* Different positions */
+
+.floating-emojis span:nth-child(1){
+left:5%;
+animation-duration:15s;
+}
+
+.floating-emojis span:nth-child(2){
+left:18%;
+animation-duration:18s;
+animation-delay:2s;
+}
+
+.floating-emojis span:nth-child(3){
+left:30%;
+animation-duration:20s;
+animation-delay:6s;
+}
+
+.floating-emojis span:nth-child(4){
+left:45%;
+animation-duration:17s;
+animation-delay:4s;
+}
+
+.floating-emojis span:nth-child(5){
+left:60%;
+animation-duration:22s;
+animation-delay:3s;
+}
+
+.floating-emojis span:nth-child(6){
+left:73%;
+animation-duration:19s;
+animation-delay:5s;
+}
+
+.floating-emojis span:nth-child(7){
+left:86%;
+animation-duration:16s;
+animation-delay:1s;
+}
+
+.floating-emojis span:nth-child(8){
+left:95%;
+animation-duration:24s;
+animation-delay:7s;
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes floatUp{
+
+0%{
+
+transform:
+translateY(0)
+rotate(0deg);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:.8;
+
+}
+
+100%{
+
+transform:
+translateY(-120vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:none;
+
+}
+
+}
+
+.glass{
+
+animation:fadeIn 1.3s ease;
+
+}
+
+/* ==========================
+   GLOW EFFECT
+========================== */
+
+.glass::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+border-radius:30px;
+
+background:
+
+linear-gradient(
+
+120deg,
+
+transparent,
+
+rgba(255,255,255,.08),
+
+transparent
+
+);
+
+pointer-events:none;
+
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#08192f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#4b79d8;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#7aa8ff;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:900px){
+
+.glass{
+
+padding:35px;
+
+}
+
+h1{
+
+font-size:2.5rem;
+
+}
+
+h2{
+
+font-size:1.7rem;
+
+}
+
+#countdown{
+
+gap:12px;
+
+}
+
+#countdown div{
+
+width:90px;
+
+padding:15px;
+
+}
+
+#countdown span{
+
+font-size:1.5rem;
+
+}
+
+}
+
+@media(max-width:650px){
+
+header{
+
+padding:20px;
+
+}
+
+.glass{
+
+padding:25px;
+
+border-radius:22px;
+
+}
+
+h1{
+
+font-size:2rem;
+
+}
+
+h2{
+
+font-size:1.35rem;
+
+}
+
+.welcome{
+
+font-size:.95rem;
+
+}
+
+.buttons{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.btn,
+.btn2,
+.map-btn{
+
+width:100%;
+
+max-width:320px;
+
+}
+
+.item{
+
+font-size:55px;
+
+padding:25px;
+
+}
+
+footer{
+
+font-size:.95rem;
+
+}
+
+}
+
+@media(max-width:450px){
+
+#countdown{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+#countdown div{
+
+width:100%;
+
+}
+
+.gallery{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+/* ==========================
+   END
+========================== */
